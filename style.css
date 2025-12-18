@@ -1,0 +1,130 @@
+:root {
+    --fruit-color: #fb923c; /* Соковитий помаранчевий */
+    --veggie-color: #4ade80; /* Свіжий зелений */
+    --bg-body: #f1f5f9;
+    --text-dark: #0f172a;
+    --white: #ffffff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-dark);
+}
+
+.container { max-width: 1400px; margin: 0 auto; padding: 0 30px; }
+
+/* Header */
+.navbar {
+    background: var(--white);
+    padding: 1.5rem 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo-area { display: flex; align-items: center; gap: 20px; }
+
+.logo-circle {
+    background: linear-gradient(135deg, var(--fruit-color), var(--veggie-color));
+    color: white;
+    width: 50px; height: 50px;
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.5rem;
+}
+
+.user-name { font-size: 1.8rem; font-weight: 800; color: var(--text-dark); }
+
+/* Layout */
+.grid-layout {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 40px;
+    margin-top: 50px;
+    align-items: start;
+}
+
+/* Sidebar & Navigation (Шрифт збільшено у 2 рази) */
+.sidebar {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.03);
+}
+
+.sidebar-title {
+    font-size: 1.8rem;
+    color: #94a3b8;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.category-node {
+    font-size: 2rem; /* У 2 рази більше стандарту */
+    font-weight: 700;
+    cursor: pointer;
+    padding: 15px 0;
+    display: flex;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.category-node i { margin-right: 15px; font-size: 1.4rem; }
+
+/* Кольори для категорій */
+.cat-fruits { color: var(--fruit-color); }
+.cat-vegetables { color: var(--veggie-color); }
+
+.item-node {
+    font-size: 1.6rem; /* Також значно збільшено */
+    padding: 10px 0 10px 45px;
+    cursor: pointer;
+    color: #64748b;
+    transition: 0.3s;
+}
+
+.item-node:hover { color: var(--text-dark); transform: translateX(10px); }
+
+.hidden { display: none; }
+
+/* Details Panel */
+.details-panel {
+    background: var(--white);
+    padding: 50px;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.04);
+}
+
+.info-card {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.info-card-image {
+    flex: 0 0 25%; /* Чверть сторінки */
+}
+
+.info-card-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.info-card-content { flex: 1; }
+
+.info-card-content h2 {
+    font-size: 3rem;
+    margin-bottom: 25px;
+}
+
+.info-card-content p {
+    font-size: 1.4rem;
+    line-height: 1.7;
+    color: #475569;
+}
+
+.placeholder-text { text-align: center; margin-top: 100px; color: #cbd5e1; }
+.placeholder-text i { font-size: 5rem; margin-bottom: 20px; }
